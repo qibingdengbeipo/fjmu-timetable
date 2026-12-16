@@ -1,9 +1,9 @@
 {
-  "version": "1.0.4",
-  "apk": "https://github.com/qibingdengbeipo/fjmu-timetable/releases/download/v1.0.4/fjmu-timetable-1.0.4.apk",
-  "notes": "1.0.4：课程详情可看老师邮箱与电话（一键拨打/发邮件）；修复教学内容字段；更新检查改用多镜像，国内网络更稳。",
+  "version": "1.0.5",
+  "apk": "https://github.com/qibingdengbeipo/fjmu-timetable/releases/download/v1.0.5/fjmu-timetable-1.0.5.apk",
+  "notes": "1.0.5：新增“我的”页“检查更新”按钮，支持从 GitHub 获取版本与公告；教师联系方式更新为最新邮箱数据（仅邮箱，不含手机号）；Android 版本同步升级，支持覆盖安装。",
   "announcement": {
-    "id": "2026-10-31-teacher-contact",
-    "text": "新版支持教师联系方式：点开课程详情即可查看老师邮箱与电话。"
+    "id": "2026-12-17-v1.0.5",
+    "text": "新版 1.0.5 已发布：新增“检查更新”按钮，教师联系方式更新为最新邮箱数据。"
   }
 }
